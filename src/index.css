@@ -299,7 +299,9 @@ main { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
 .contact-card p { margin: 0 0 20px; color: var(--muted); font-size: 14.5px; }
 .contact-list { list-style: none; margin: 0; padding: 0; }
 .contact-list li + li { border-top: 1px solid var(--line); }
-.contact-list a, .contact-list div { display: flex; align-items: center; gap: 12px; padding: 10px 18px; }
+.contact-list > li > a,
+.contact-list > li > div { display: flex; align-items: center; gap: 12px; padding: 9px 18px; }
+.contact-list li > div > div { display: flex; align-items: center; gap: 10px; min-width: 0; }
 .contact-list a:hover { background: #f8f8fc; }
 .contact-icon {
   display: inline-flex;
@@ -312,8 +314,8 @@ main { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
   color: var(--accent);
   flex-shrink: 0;
 }
-.contact-label { font-size: 10.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
-.contact-value { font-size: 14px; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.contact-list .contact-label { font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); flex: 0 0 auto; }
+.contact-list .contact-value { font-size: 13.5px; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 @media (max-width: 600px) {
   .contact-value { white-space: normal; overflow-wrap: anywhere; text-overflow: clip; }
   .contact-list a > div,
@@ -323,14 +325,13 @@ main { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
   .card-head > .badge { font-size: 9px; padding: 2px 7px; letter-spacing: 0.04em; }
   .card-head { gap: 8px; }
   /* compact contact list: one tight row per item */
-  .contact-list a,
-  .contact-list div { padding: 8px 14px; gap: 10px; }
-  .contact-list a > div,
-  .contact-list li > div > div { flex-direction: row; align-items: baseline; gap: 8px; min-width: 0; }
+  .contact-list > li > a,
+  .contact-list > li > div { padding: 7px 14px; gap: 10px; }
+  .contact-list li > div > div { align-items: baseline; gap: 8px; }
   .contact-icon { width: 22px; height: 22px; border-radius: 6px; }
   .contact-icon svg { width: 12px; height: 12px; }
-  .contact-label { font-size: 9px; letter-spacing: 0.05em; flex: 0 0 auto; }
-  .contact-value { font-size: 13px; white-space: normal; overflow-wrap: anywhere; }
+  .contact-list .contact-label { font-size: 9px; letter-spacing: 0.05em; }
+  .contact-list .contact-value { font-size: 12.5px; white-space: normal; overflow-wrap: anywhere; }
 }
 
 /* ---------- footer ---------- */

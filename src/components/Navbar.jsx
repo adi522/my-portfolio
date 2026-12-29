@@ -78,13 +78,13 @@ export default function Navbar() {
 
         <button
           type="button"
-          className="nav-toggle"
-          aria-label="Open menu"
+          className={`nav-toggle${open ? " is-open" : ""}`}
+          aria-label={open ? "Close menu" : "Open menu"}
           aria-expanded={open}
           aria-controls="mobile-drawer"
-          onClick={openDrawer}
+          onClick={() => (open ? closeDrawer() : openDrawer())}
         >
-          <FiMenu />
+          {open ? <FiX /> : <FiMenu />}
         </button>
       </header>
 
@@ -98,20 +98,6 @@ export default function Navbar() {
         className={`drawer${open ? " open" : ""}`}
         aria-hidden={!open}
       >
-        <div className="drawer-head">
-          <span className="nav-brand">
-            Aditya<span>.</span>
-          </span>
-          <button
-            type="button"
-            className="drawer-close"
-            aria-label="Close menu"
-            onClick={() => closeDrawer()}
-          >
-            <FiX />
-          </button>
-        </div>
-
         <nav className="drawer-links">
           {links.map((l) => (
             <a key={l.href} href={l.href} onClick={() => closeDrawer()}>

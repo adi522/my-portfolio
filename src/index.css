@@ -264,8 +264,8 @@ main { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
 .card:hover { transform: translateY(-2px); border-color: #d6d8e6; box-shadow: 0 14px 34px rgba(15, 17, 23, 0.07); }
 .card-head { display: flex; align-items: flex-start; gap: 12px; }
 .card-head .links { margin-left: auto; }
-.card h3 { margin: 0; font-size: 19px; letter-spacing: -0.01em; min-width: 0; }
-.card h3 .badge { display: inline-flex; align-items: center; gap: 4px; margin-left: 8px; vertical-align: middle; white-space: nowrap; }
+.card h3 { margin: 0; font-size: 19px; letter-spacing: -0.01em; display: flex; align-items: center; gap: 8px; flex-wrap: nowrap; min-width: 0; }
+.card h3 .badge { display: inline-flex; align-items: center; gap: 4px; flex: 0 0 auto; white-space: nowrap; }
 .card-head > h3 { min-width: 0; }
 .card-head > .badge { flex: 0 0 auto; white-space: nowrap; }
 .card p { margin: 0; color: var(--muted); font-size: 14.5px; }

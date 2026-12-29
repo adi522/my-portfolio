@@ -314,8 +314,8 @@ main { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
   color: var(--accent);
   flex-shrink: 0;
 }
-.contact-list .contact-label { font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); flex: 0 0 auto; }
-.contact-list .contact-value { font-size: 13.5px; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.contact-list .contact-label { margin: 0; font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); flex: 0 0 auto; }
+.contact-list .contact-value { margin: 0; font-size: 13.5px; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 @media (max-width: 600px) {
   .contact-value { white-space: normal; overflow-wrap: anywhere; text-overflow: clip; }
   .contact-list a > div,

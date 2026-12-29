@@ -272,15 +272,21 @@ main { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
 .card .links { display: flex; gap: 16px; font-size: 14px; font-weight: 600; color: var(--accent); margin-top: auto; }
 .card .links a:hover { text-decoration: underline; }
 .badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
   font-size: 10px;
   font-weight: 700;
+  line-height: 1;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: #7c3aed;
   background: #f1ebff;
   border-radius: 999px;
-  padding: 3px 8px;
+  padding: 4px 8px;
 }
+.badge svg { display: block; flex: 0 0 auto; }
 .badge-muted { color: #4b5563; background: #f1f2f6; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .chip { font-size: 12px; font-weight: 500; color: #3b3f4d; background: #f2f3f7; border-radius: 999px; padding: 4px 10px; }

@@ -117,6 +117,15 @@ export const experience = [
 
 export const projects = [
   {
+    title: "CineChat",
+    description:
+      "A live movie discovery and chat app over a catalogue of 1,442 films. A BM25 index plus on-demand TMDB lookups ground every answer, which cites the film it came from and refuses rather than inventing a plot, director or rating. React, TypeScript and Tailwind on Node serverless functions, with a Groq to Gemini to OpenRouter provider chain and an offline extractive fallback, a shared answer cache, Supabase auth with Google and email sign-in, per-user and per-IP token-bucket rate limits, and search-based personalisation guarded by Postgres row-level security.",
+    tech: ["React", "TypeScript", "Tailwind CSS", "Node.js", "Supabase", "PostgreSQL"],
+    featured: true,
+    live: "https://cinechat-phi.vercel.app",
+    repo: "https://github.com/adi522/cinechat",
+  },
+  {
     title: "Trading Platform",
     description:
       "A full-stack trading portal with role-based authentication and authorization. Built an automated bot that places orders using custom trading logic, with a complete trade history view for auditing every executed and pending order.",

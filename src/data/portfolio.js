@@ -29,7 +29,7 @@ export const personal = {
   name: "Aditya Nagmal",
   role: "Software Engineer",
   tagline: "I build responsive, performant web experiences with React.",
-  bio: "Software Engineer with 1+ year of experience in full-stack web development. Proficient in React.js and Express.js. I build responsive user interfaces and seamless user experiences for enterprise applications — currently shipping production work at Binated INC.",
+  bio: "Software Engineer with nearly 2 years of hands-on experience in full-stack web development. Proficient in React.js and Express.js. I build responsive user interfaces and seamless user experiences for enterprise applications — currently shipping production work at Binated INC.",
   location: "Pune, India",
   email: "adityanagmal1244@gmail.com",
   phone: "+91 8856881244",

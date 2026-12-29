@@ -5,10 +5,7 @@ export default function Footer() {
   return (
     <footer className="footer">
       <div className="footer-inner">
-        <p style={{ margin: 0 }}>
-          © {new Date().getFullYear()} {personal.name}. Built with React,
-          Tailwind, and three.js.
-        </p>
+        <p className="footer-name">{personal.name}</p>
         <div className="footer-icons">
           <a href={personal.github} target="_blank" rel="noreferrer" aria-label="GitHub">
             <FiGithub size={16} />
@@ -23,6 +20,7 @@ export default function Footer() {
             <FiArrowUp size={14} />
           </a>
         </div>
+        <p className="footer-copy">© 2027</p>
       </div>
     </footer>
   );

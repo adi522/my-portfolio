@@ -8,7 +8,6 @@ import {
   SiExpress,
   SiMongodb,
   SiDocker,
-  SiKubernetes,
   SiHtml5,
   SiCss,
   SiGreensock,
@@ -22,8 +21,12 @@ import {
   SiPython,
   SiFlask,
   SiMysql,
+  SiLaravel,
+  SiPhp,
+  SiSupabase,
+  SiFastapi,
+  SiGraphql,
 } from "react-icons/si";
-import { FaJava } from "react-icons/fa";
 
 export const personal = {
   name: "Aditya Nagmal",
@@ -59,9 +62,12 @@ export const skillGroups = [
     items: [
       { name: "Node.js", Icon: SiNodedotjs, color: "#339933" },
       { name: "Express.js", Icon: SiExpress, color: "#888888" },
+      { name: "PHP", Icon: SiPhp, color: "#777BB4" },
+      { name: "Laravel", Icon: SiLaravel, color: "#FF2D20" },
       { name: "Python", Icon: SiPython, color: "#3776AB" },
       { name: "Flask", Icon: SiFlask, color: "#000000" },
-      { name: "Java", Icon: FaJava, color: "#E76F00" },
+      { name: "FastAPI", Icon: SiFastapi, color: "#009688" },
+      { name: "GraphQL", Icon: SiGraphql, color: "#E10098" },
     ],
   },
   {
@@ -69,13 +75,13 @@ export const skillGroups = [
     items: [
       { name: "MongoDB", Icon: SiMongodb, color: "#47A248" },
       { name: "MySQL", Icon: SiMysql, color: "#4479A1" },
+      { name: "Supabase", Icon: SiSupabase, color: "#3FCF8E" },
     ],
   },
   {
     category: "DevOps & Infra",
     items: [
       { name: "Docker", Icon: SiDocker, color: "#2496ED" },
-      { name: "Kubernetes", Icon: SiKubernetes, color: "#326CE5" },
       { name: "Vercel", Icon: SiVercel, color: "#000000" },
       { name: "Netlify", Icon: SiNetlify, color: "#00C7B7" },
     ],
@@ -98,6 +104,9 @@ export const experience = [
     period: "March 2025 — Present",
     location: "Pune",
     points: [
+      "Shipped AI features across Binated's in-house products: GPT-4o intent classification in a Laravel visitor management system, NLP resume parsing and ATS job-fit scoring in the candidate screening portal, and an AI interview bot.",
+      "Built an LLM-powered ticketing platform that auto-classifies incoming tickets, predicts priority, and drafts suggested resolutions, with SLA tracking on an operations dashboard.",
+      "Delivered an HRMS serving 400 employees, with attendance anomaly detection, automated payroll reporting, and a GPT-4 conversational HR assistant.",
       "Contributing to development and maintenance of Binated.com and Binated.ai with focus on responsive UIs and seamless user experiences.",
       "Designed and implemented features for the client dashboard ensuring functionality and performance across modern browsers.",
       "Collaborate cross-functionally on ongoing frontend and backend initiatives.",

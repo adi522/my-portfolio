@@ -7,7 +7,7 @@ export default function Footer() {
       <div className="footer-inner">
         <p style={{ margin: 0 }}>
           © {new Date().getFullYear()} {personal.name}. Built with React,
-          Tailwind, and Framer Motion.
+          Tailwind, and three.js.
         </p>
         <div className="footer-icons">
           <a href={personal.github} target="_blank" rel="noreferrer" aria-label="GitHub">

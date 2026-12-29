@@ -24,7 +24,7 @@ export default function Contact() {
       id="contact"
       eyebrow="Contact"
       title="Let's build something."
-      kicker="Open to junior/mid frontend and full-stack roles, freelance, or interesting collaborations. The fastest way to reach me is email."
+      kicker="Open to software engineer and full-stack roles, freelance, or interesting collaborations. The fastest way to reach me is email."
     >
       <div className="grid gap-5 md:grid-cols-5">
         <motion.div

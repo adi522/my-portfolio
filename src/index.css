@@ -341,14 +341,22 @@ main { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
 .footer-inner {
   max-width: var(--max);
   margin: 0 auto;
-  padding: 26px 24px 44px;
+  padding: 22px 24px 34px;
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
   align-items: center;
-  justify-content: space-between;
   color: var(--muted);
   font-size: 13px;
+}
+.footer-name { margin: 0; font-weight: 600; color: var(--ink); }
+.footer-copy { margin: 0; }
+.footer-inner .footer-icons { margin-left: auto; }
+@media (max-width: 600px) {
+  .footer-inner { padding: 18px 18px 26px; gap: 10px; }
+  .footer-name { flex: 1 0 100%; }
+  .footer-inner .footer-icons { margin-left: 0; }
+  .footer-copy { margin-left: auto; }
 }
 .footer-icons { display: flex; align-items: center; gap: 14px; }
 .footer-icons a:hover { color: var(--accent); }

@@ -36,7 +36,7 @@ export const personal = {
   github: "https://github.com/adi522",
   linkedin: "https://linkedin.com/in/aditya-nagmal-",
   resume:
-    "https://drive.google.com/uc?export=download&id=141mvkceTjOWMjN63dA7QJudlmDK4T3jL",
+    "https://drive.google.com/uc?export=download&id=1pjxMpEEVR70NzIpYZfAxSKMTkATTzOSz",
 };
 
 export const skillGroups = [

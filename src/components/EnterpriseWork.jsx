@@ -15,10 +15,12 @@ export default function EnterpriseWork() {
         {enterpriseWork.map((w) => (
           <article key={w.title} className="card">
             <div className="card-head">
-              <h3>{w.title}</h3>
-              <span className="badge badge-muted">
-                <FiLock size={10} /> Professional
-              </span>
+              <h3>
+                {w.title}
+                <span className="badge badge-muted">
+                  <FiLock size={10} /> Professional
+                </span>
+              </h3>
             </div>
 
             <p>{w.summary}</p>

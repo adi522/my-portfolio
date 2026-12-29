@@ -390,8 +390,8 @@ main { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
 @media (max-width: 760px) {
   .nav { padding: 14px 18px; gap: 12px; }
   .nav-links { display: none; }
-  .nav-cta { margin-left: auto; }
-  .nav-toggle { display: inline-flex; margin-left: 8px; }
+  .nav-cta { display: none; }
+  .nav-toggle { display: inline-flex; margin-left: auto; }
   main { padding: 0 18px; }
   .hero { margin: 0 -18px; padding: 0 18px; min-height: 78vh; }
   .about-grid, .project-grid { grid-template-columns: 1fr; }

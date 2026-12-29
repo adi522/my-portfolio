@@ -262,8 +262,12 @@ main { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
   transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
 .card:hover { transform: translateY(-2px); border-color: #d6d8e6; box-shadow: 0 14px 34px rgba(15, 17, 23, 0.07); }
-.card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
-.card h3 { margin: 0; font-size: 19px; letter-spacing: -0.01em; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.card-head { display: flex; align-items: flex-start; gap: 12px; }
+.card-head .links { margin-left: auto; }
+.card h3 { margin: 0; font-size: 19px; letter-spacing: -0.01em; display: flex; align-items: center; gap: 8px; flex-wrap: nowrap; min-width: 0; }
+.card h3 .badge { flex: 0 0 auto; white-space: nowrap; }
+.card-head > h3 { min-width: 0; }
+.card-head > .badge { flex: 0 0 auto; white-space: nowrap; }
 .card p { margin: 0; color: var(--muted); font-size: 14.5px; }
 .card .links { display: flex; gap: 16px; font-size: 14px; font-weight: 600; color: var(--accent); margin-top: auto; }
 .card .links a:hover { text-decoration: underline; }
@@ -314,6 +318,10 @@ main { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
   .contact-value { white-space: normal; overflow-wrap: anywhere; text-overflow: clip; }
   .contact-list a > div,
   .contact-list li > div > div { flex-direction: column; align-items: flex-start; gap: 2px; }
+  .card h3 { font-size: 17.5px; gap: 6px; }
+  .card h3 .badge,
+  .card-head > .badge { font-size: 9px; padding: 2px 7px; letter-spacing: 0.04em; }
+  .card-head { gap: 8px; }
 }
 
 /* ---------- footer ---------- */
